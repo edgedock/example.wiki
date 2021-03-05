@@ -4,7 +4,7 @@ These examples illustrate various application service networks that can be confi
 ### 1. First example service (service1)
 service1 to be used in various examples.
 
-![](../network/media/service1.png)
+![](network/media/service1.png)
 
 ### 2. Second example service (service2)
 service2 to be used in various examples.
